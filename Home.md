@@ -1,17 +1,17 @@
 Welcome to the N95Inp wiki!
 
-* [D01 DELTA WING WITH BICONVEX CROSS SECTION](https://github.com/ceanwang/N95Inp/wiki/D01) 
-* D02 INERTIA RELIEF ANALYSIS
-* D03 VIBRATIONS
-* D04
-* D05
-* D06
-* D07
-* D08
-* D09
-* D10
-* D11
-* D12
-* D13
-* D14
-* D15
+* [D01 SOL 1](https://github.com/ceanwang/N95Inp/wiki/D01) 
+* D02 SOL 2
+* D03 SOL 3
+* D04 SOL 4
+* D05 SOL 5
+* D06 SOL 6
+* D07 SOL 7
+* D08 SOL 8
+* D09 SOL 9
+* D10 SOL 10
+* D11 SOL 11
+* D12 SOL 12
+* D13 SOL 13
+* D14 SOL 14
+* D15 SOL 15
