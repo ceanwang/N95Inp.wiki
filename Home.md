@@ -1,4 +1,4 @@
-Welcome to the N95Inp wiki!
+NASTRAN-95 Inp demo case files:
 
 * [D01 SOL 1](https://github.com/ceanwang/N95Inp/wiki/D01) 
 * D02 SOL 2
