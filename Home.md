@@ -2,7 +2,7 @@ Welcome to the N95Inp wiki!
 
 * [D01 SOL 1](https://github.com/ceanwang/N95Inp/wiki/D01) 
 * D02 SOL 2
-* D03 SOL 3
+* [D03 SOL 3](https://github.com/ceanwang/N95Inp/wiki/D03)
 * D04 SOL 4
 * D05 SOL 5
 * D06 SOL 6
