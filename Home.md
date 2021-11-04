@@ -7,7 +7,7 @@ NASTRAN-95 Inp demo case files:
 * [D05 SOL 5](https://github.com/ceanwang/N95Inp/wiki/D05)
 * [D06 SOL 6](https://github.com/ceanwang/N95Inp/wiki/D06-01)
 * D07 SOL 7
-* D08 SOL 8
+* [D08 SOL 8](https://github.com/ceanwang/N95Inp/wiki/D08)
 * D09 SOL 9
 * D10 SOL 10
 * D11 SOL 11
