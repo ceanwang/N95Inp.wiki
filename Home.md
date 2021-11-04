@@ -13,5 +13,5 @@ NASTRAN-95 Inp demo case files:
 * D11 SOL 11
 * D12 SOL 12
 * D13 SOL 13
-* D14 SOL 14
+* [D14 SOL 14](https://github.com/ceanwang/N95Inp/wiki/D14)
 * D15 SOL 15
